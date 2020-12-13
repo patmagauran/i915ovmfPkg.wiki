@@ -26,3 +26,5 @@ This project attempts to create a UEFI driver for the intel integrated GPUS so t
 
 * May have issues with thunderbolt eGPUs. If you encounter problems, try with it unplugged
 * GVT-G may struggle with external displays(even if through an eGPU or other GPU)
+* HDMI Output may not work on your system.
+* DP over USB-C or Thunderbolt probably won't work as that isn't integrated into the GPU AFAIK

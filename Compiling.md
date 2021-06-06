@@ -6,7 +6,7 @@
 2. Download all the needed files and dependencies and setup the workspace.
 
     ```bash
-    mkdir i195dev
+    mkdir i915dev
     cd i915dev/
     git clone https://github.com/RotatingFans/i915ovmfPkg.git
     git clone https://github.com/tianocore/edk2.git

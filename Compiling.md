@@ -1,14 +1,25 @@
 # Compiling
 
+## Ubuntu 20.04.2 LTS
+
+1. Make sure your system is fully up to date: `sudo apt update && sudo apt upgrade`
+2. Install the requisite libraries and software: `sudo apt install iasl nasm clang lld cmake automake build-essential uuid-dev git gcc python3-distutils python-is-python3`
+3. Follow common instructions for linux
+
 ## Fedora 32
 
-1. First update to the latests packages: `sudo dnf update`
-2. Download all the needed files and dependencies and setup the workspace.
+1. First update to the latest packages: `sudo dnf update`
+2. Install the requisite packages: `sudo dnf install libuuid-devel iasl nasm clang lld-devel llvm-devel cmake automake`
+3. Follow common Linux instructions
+
+## Common Linux Install
+
+1. Download all the needed files and dependencies and setup the workspace.
 
     ```bash
     mkdir i915dev
     cd i915dev/
-    git clone https://github.com/RotatingFans/i915ovmfPkg.git
+    git clone https://github.com/patmagauran/i915ovmfPkg.git
     git clone https://github.com/tianocore/edk2.git
     git clone https://github.com/tianocore/edk2-platforms.git
     cd edk2-platforms/
@@ -18,13 +29,13 @@
     cd ..
     mkdir Conf
     cp i915ovmfPkg/target.txt Conf/target.txt
-    sudo dnf install libuuid-devel iasl nasm clang lld-devel llvm-devel cmake automake
     ```
 
-3. Edit the `build.sh` file to use the newly created workspace.
+2. Edit the `build.sh` file to use the newly created workspace.
     - Modify the `WORKSPACE` variable to point to your new folder(ex `/home/USER/i915dev`)
-4. Try to build the code: `sudo ./i915ovmfPkg/build.sh`
+3. Try to build the code: `sudo ./i915ovmfPkg/build.sh`
     - **Note** Sudo may be required for a variety of reasons.
+    - If you recieve an error about BaseTools, please navigate to the `WORKSPACE` folder and run `sudo make -C edk2/BaseTools/` then try again.
 
 ### Using compiled version
 

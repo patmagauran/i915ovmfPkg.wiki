@@ -25,6 +25,7 @@
     cd edk2-platforms/
     git submodule update --init
     cd ../edk2
+    git switch stable/202011
     git submodule update --init
     cd ..
     mkdir Conf

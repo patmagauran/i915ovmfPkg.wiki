@@ -37,7 +37,7 @@
 3. Try to build the code: `sudo ./i915ovmfPkg/build.sh`
     - **Note** Sudo may be required for a variety of reasons.
     - If you recieve an error about BaseTools, please navigate to the `WORKSPACE` folder and run `sudo make -C edk2/BaseTools/` then try again.
-
+    - If the BaseTools Build gives errors such as `-W-NoVlaParameter`, remove `-werror` from `edk2/BaseTools/Source/C/Makefiles/header.makefile` - This applies for gcc versions >= 11
 ### Using compiled version
 
 1. Use most of the commands and steps listed on the Using Page, **BUT**
